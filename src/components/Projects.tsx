@@ -5,7 +5,7 @@ import ExternalICon from "@mui/icons-material/LinkedIn";
 import { useTranslation } from "react-i18next";
 
 // Import the image
-import proyecto1 from '@/assets/proyecto1.jpeg';
+import proyecto1 from '../assets/proyecto1.jpeg';
 
 const projects = [
   {
