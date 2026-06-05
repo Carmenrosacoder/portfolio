@@ -1,0 +1,44 @@
+{
+    "nav": {
+        "projects": "Proyectos",
+        "skills": "Habilidades",
+        "contact": "Contacto"
+    },
+    "hero": {
+        "greeting": "Soy",
+        "subtitle": "Desarrolladora Front-end",
+        "description": "Creo experiencias web atractivas y funcionales que resuelven problemas reales. Me especializo en React, TypeScript y tecnologías web modernas.",
+        "cta": "Ponte en contacto"
+    },
+    "projects": {
+        "title": "Mis Proyectos",
+        "description": "Aquí hay algunos de mis trabajos recientes",
+        "viewMore": "Ver Más"
+    },
+    "skills": {
+        "title": "Habilidades",
+        "description": "Tecnologías con las que trabajo",
+        "frontend": "Frontend",
+        "backend": "Backend",
+        "tools": "Herramientas & Otros"
+    },
+    "contact": {
+        "title": "Ponte en Contacto",
+        "description": "No dudes en comunicarte conmigo para cualquier consulta",
+        "form": {
+            "title": "Enviar un Mensaje",
+            "description": "Completa el formulario a continuación y me pondré en contacto contigo lo antes posible",
+            "name": "Nombre",
+            "email": "Correo Electrónico",
+            "message": "Mensaje",
+            "send": "Enviar Mensaje",
+            "sending": "Enviando..."
+        },
+        "success": "¡Mensaje enviado exitosamente!",
+        "error": "Falló al enviar el mensaje"
+    },
+    "footer": {
+        "rights": "Todos los derechos reservados",
+        "year": "2025"
+    }
+}
